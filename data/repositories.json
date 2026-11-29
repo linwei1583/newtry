@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:15:12.871410+00:00",
+  "updatedAt": "2026-11-29T01:22:18.908589+00:00",
   "repositories": [
     {
       "rank": 1,
@@ -9,8 +9,8 @@
       "url": "https://github.com/codecrafters-io/build-your-own-x",
       "description": "Master programming by recreating your favorite technologies from scratch.",
       "language": "Markdown",
-      "stars": 566175,
-      "forks": 52876,
+      "stars": 566226,
+      "forks": 52889,
       "pushedAt": "2026-11-19T05:32:02Z",
       "license": "",
       "topics": [
@@ -30,8 +30,8 @@
       "url": "https://github.com/sindresorhus/awesome",
       "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
       "language": null,
-      "stars": 544353,
-      "forks": 38732,
+      "stars": 544461,
+      "forks": 38740,
       "pushedAt": "2026-09-02T02:10:47Z",
       "license": "CC0-1.0",
       "topics": [
@@ -50,8 +50,8 @@
       "url": "https://github.com/public-apis/public-apis",
       "description": "A collective list of free APIs",
       "language": "Python",
-      "stars": 501896,
-      "forks": 56502,
+      "stars": 501949,
+      "forks": 56535,
       "pushedAt": "2026-11-27T19:07:13Z",
       "license": "MIT",
       "topics": [
@@ -78,9 +78,9 @@
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
       "language": "TypeScript",
-      "stars": 482056,
-      "forks": 116995,
-      "pushedAt": "2026-11-28T20:10:39Z",
+      "stars": 482280,
+      "forks": 117055,
+      "pushedAt": "2026-11-29T01:03:53Z",
       "license": "MIT",
       "topics": [
         "agent-skills",
@@ -113,8 +113,8 @@
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "language": "TypeScript",
-      "stars": 459696,
-      "forks": 47347,
+      "stars": 459709,
+      "forks": 47346,
       "pushedAt": "2026-11-27T12:00:14Z",
       "license": "BSD-3-Clause",
       "topics": [
@@ -143,8 +143,8 @@
       "url": "https://github.com/EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
       "language": "Python",
-      "stars": 402402,
-      "forks": 67281,
+      "stars": 402422,
+      "forks": 67284,
       "pushedAt": "2026-11-27T01:01:33Z",
       "license": "CC-BY-4.0",
       "topics": [
@@ -163,9 +163,9 @@
       "url": "https://github.com/openclaw/openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "language": "TypeScript",
-      "stars": 395369,
-      "forks": 83005,
-      "pushedAt": "2026-11-28T20:14:06Z",
+      "stars": 395409,
+      "forks": 83025,
+      "pushedAt": "2026-11-29T01:20:30Z",
       "license": "MIT",
       "topics": [
         "ai",
@@ -185,8 +185,8 @@
       "url": "https://github.com/donnemartin/system-design-primer",
       "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
       "language": "Python",
-      "stars": 379598,
-      "forks": 59413,
+      "stars": 379634,
+      "forks": 59419,
       "pushedAt": "2026-09-15T01:10:09Z",
       "license": "NOASSERTION",
       "topics": [
@@ -213,8 +213,8 @@
       "url": "https://github.com/nilbuild/developer-roadmap",
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "language": "TypeScript",
-      "stars": 372952,
-      "forks": 45514,
+      "stars": 372985,
+      "forks": 45521,
       "pushedAt": "2026-11-27T18:47:20Z",
       "license": "NOASSERTION",
       "topics": [
@@ -246,8 +246,8 @@
       "url": "https://github.com/jwasham/coding-interview-university",
       "description": "A complete computer science study plan to become a software engineer.",
       "language": null,
-      "stars": 365168,
-      "forks": 85287,
+      "stars": 365180,
+      "forks": 85293,
       "pushedAt": "2026-11-07T16:03:02Z",
       "license": "CC-BY-SA-4.0",
       "topics": [
