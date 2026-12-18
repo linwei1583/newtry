@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:17:48.682247+00:00",
+  "updatedAt": "2026-12-18T00:43:53.815190+00:00",
   "repositories": [
     {
       "rank": 1,
@@ -9,8 +9,8 @@
       "url": "https://github.com/codecrafters-io/build-your-own-x",
       "description": "Master programming by recreating your favorite technologies from scratch.",
       "language": "Markdown",
-      "stars": 569753,
-      "forks": 53147,
+      "stars": 569774,
+      "forks": 53151,
       "pushedAt": "2026-11-19T05:32:02Z",
       "license": "",
       "topics": [
@@ -30,8 +30,8 @@
       "url": "https://github.com/sindresorhus/awesome",
       "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
       "language": null,
-      "stars": 554253,
-      "forks": 39131,
+      "stars": 554311,
+      "forks": 39137,
       "pushedAt": "2026-09-02T02:10:47Z",
       "license": "CC0-1.0",
       "topics": [
@@ -50,8 +50,8 @@
       "url": "https://github.com/public-apis/public-apis",
       "description": "A collective list of free APIs",
       "language": "Python",
-      "stars": 505296,
-      "forks": 57431,
+      "stars": 505310,
+      "forks": 57433,
       "pushedAt": "2026-12-17T18:44:15Z",
       "license": "MIT",
       "topics": [
@@ -78,9 +78,9 @@
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "language": "TypeScript",
-      "stars": 502838,
-      "forks": 120387,
-      "pushedAt": "2026-12-17T17:20:44Z",
+      "stars": 502922,
+      "forks": 120404,
+      "pushedAt": "2026-12-18T00:34:19Z",
       "license": "MIT",
       "topics": [
         "agent-skills",
@@ -113,8 +113,8 @@
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "language": "TypeScript",
-      "stars": 460338,
-      "forks": 46910,
+      "stars": 460341,
+      "forks": 46908,
       "pushedAt": "2026-12-17T20:46:57Z",
       "license": "BSD-3-Clause",
       "topics": [
@@ -143,7 +143,7 @@
       "url": "https://github.com/EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
       "language": "Python",
-      "stars": 403939,
+      "stars": 403944,
       "forks": 67362,
       "pushedAt": "2026-12-17T04:14:19Z",
       "license": "CC-BY-4.0",
@@ -163,9 +163,9 @@
       "url": "https://github.com/openclaw/openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "language": "TypeScript",
-      "stars": 396367,
-      "forks": 83238,
-      "pushedAt": "2026-12-17T21:17:43Z",
+      "stars": 396379,
+      "forks": 83240,
+      "pushedAt": "2026-12-18T00:43:44Z",
       "license": "MIT",
       "topics": [
         "ai",
@@ -185,8 +185,8 @@
       "url": "https://github.com/donnemartin/system-design-primer",
       "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
       "language": "Python",
-      "stars": 380702,
-      "forks": 59540,
+      "stars": 380709,
+      "forks": 59541,
       "pushedAt": "2026-09-15T01:10:09Z",
       "license": "NOASSERTION",
       "topics": [
@@ -213,8 +213,8 @@
       "url": "https://github.com/nilbuild/developer-roadmap",
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "language": "TypeScript",
-      "stars": 374011,
-      "forks": 45508,
+      "stars": 374014,
+      "forks": 45509,
       "pushedAt": "2026-12-16T17:26:40Z",
       "license": "NOASSERTION",
       "topics": [
@@ -246,8 +246,8 @@
       "url": "https://github.com/jwasham/coding-interview-university",
       "description": "A complete computer science study plan to become a software engineer.",
       "language": null,
-      "stars": 365841,
-      "forks": 85219,
+      "stars": 365838,
+      "forks": 85220,
       "pushedAt": "2026-11-07T16:03:02Z",
       "license": "CC-BY-SA-4.0",
       "topics": [
