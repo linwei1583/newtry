@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:49:09.114882+00:00",
+  "updatedAt": "2026-12-31T11:11:42.283951+00:00",
   "repositories": [
     {
       "rank": 1,
@@ -9,8 +9,8 @@
       "url": "https://github.com/codecrafters-io/build-your-own-x",
       "description": "Master programming by recreating your favorite technologies from scratch.",
       "language": "Markdown",
-      "stars": 572381,
-      "forks": 53328,
+      "stars": 572515,
+      "forks": 53336,
       "pushedAt": "2026-12-29T09:34:01Z",
       "license": "",
       "topics": [
@@ -30,8 +30,8 @@
       "url": "https://github.com/sindresorhus/awesome",
       "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
       "language": null,
-      "stars": 561529,
-      "forks": 39451,
+      "stars": 561738,
+      "forks": 39455,
       "pushedAt": "2026-09-02T02:10:47Z",
       "license": "CC0-1.0",
       "topics": [
@@ -50,8 +50,8 @@
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "language": "TypeScript",
-      "stars": 517313,
-      "forks": 122279,
+      "stars": 517843,
+      "forks": 122338,
       "pushedAt": "2026-12-30T17:27:47Z",
       "license": "MIT",
       "topics": [
@@ -85,8 +85,8 @@
       "url": "https://github.com/public-apis/public-apis",
       "description": "A collective list of free APIs",
       "language": "Python",
-      "stars": 507420,
-      "forks": 58084,
+      "stars": 507502,
+      "forks": 58103,
       "pushedAt": "2026-12-27T07:32:06Z",
       "license": "MIT",
       "topics": [
@@ -113,8 +113,8 @@
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "language": "TypeScript",
-      "stars": 460736,
-      "forks": 46908,
+      "stars": 460748,
+      "forks": 46916,
       "pushedAt": "2026-12-30T19:15:03Z",
       "license": "BSD-3-Clause",
       "topics": [
@@ -143,8 +143,8 @@
       "url": "https://github.com/EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
       "language": "Python",
-      "stars": 404610,
-      "forks": 67466,
+      "stars": 404628,
+      "forks": 67467,
       "pushedAt": "2026-12-31T02:30:57Z",
       "license": "CC-BY-4.0",
       "topics": [
@@ -163,9 +163,9 @@
       "url": "https://github.com/openclaw/openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "language": "TypeScript",
-      "stars": 397152,
-      "forks": 83331,
-      "pushedAt": "2026-12-31T02:47:58Z",
+      "stars": 397185,
+      "forks": 83328,
+      "pushedAt": "2026-12-31T11:11:40Z",
       "license": "MIT",
       "topics": [
         "ai",
@@ -185,8 +185,8 @@
       "url": "https://github.com/donnemartin/system-design-primer",
       "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
       "language": "Python",
-      "stars": 382303,
-      "forks": 59693,
+      "stars": 382373,
+      "forks": 59703,
       "pushedAt": "2026-09-15T01:10:09Z",
       "license": "NOASSERTION",
       "topics": [
@@ -213,8 +213,8 @@
       "url": "https://github.com/nilbuild/developer-roadmap",
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "language": "TypeScript",
-      "stars": 374830,
-      "forks": 45557,
+      "stars": 374845,
+      "forks": 45556,
       "pushedAt": "2026-12-28T15:37:26Z",
       "license": "NOASSERTION",
       "topics": [
@@ -246,7 +246,7 @@
       "url": "https://github.com/jwasham/coding-interview-university",
       "description": "A complete computer science study plan to become a software engineer.",
       "language": null,
-      "stars": 366343,
+      "stars": 366359,
       "forks": 85215,
       "pushedAt": "2026-11-07T16:03:02Z",
       "license": "CC-BY-SA-4.0",
