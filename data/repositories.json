@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:51:31.716151+00:00",
+  "updatedAt": "2027-01-01T00:46:48.955526+00:00",
   "repositories": [
     {
       "rank": 1,
@@ -9,8 +9,8 @@
       "url": "https://github.com/codecrafters-io/build-your-own-x",
       "description": "Master programming by recreating your favorite technologies from scratch.",
       "language": "Markdown",
-      "stars": 572596,
-      "forks": 53344,
+      "stars": 572633,
+      "forks": 53349,
       "pushedAt": "2026-12-29T09:34:01Z",
       "license": "",
       "topics": [
@@ -30,8 +30,8 @@
       "url": "https://github.com/sindresorhus/awesome",
       "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
       "language": null,
-      "stars": 561897,
-      "forks": 39459,
+      "stars": 561995,
+      "forks": 39463,
       "pushedAt": "2026-09-02T02:10:47Z",
       "license": "CC0-1.0",
       "topics": [
@@ -50,8 +50,8 @@
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "language": "TypeScript",
-      "stars": 518218,
-      "forks": 122379,
+      "stars": 518369,
+      "forks": 122401,
       "pushedAt": "2026-12-30T17:27:47Z",
       "license": "MIT",
       "topics": [
@@ -85,8 +85,8 @@
       "url": "https://github.com/public-apis/public-apis",
       "description": "A collective list of free APIs",
       "language": "Python",
-      "stars": 507565,
-      "forks": 58130,
+      "stars": 507595,
+      "forks": 58141,
       "pushedAt": "2026-12-27T07:32:06Z",
       "license": "MIT",
       "topics": [
@@ -113,8 +113,8 @@
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "language": "TypeScript",
-      "stars": 460765,
-      "forks": 46915,
+      "stars": 460762,
+      "forks": 46918,
       "pushedAt": "2026-12-30T19:15:03Z",
       "license": "BSD-3-Clause",
       "topics": [
@@ -143,7 +143,7 @@
       "url": "https://github.com/EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
       "language": "Python",
-      "stars": 404638,
+      "stars": 404645,
       "forks": 67469,
       "pushedAt": "2026-12-31T02:30:57Z",
       "license": "CC-BY-4.0",
@@ -163,9 +163,9 @@
       "url": "https://github.com/openclaw/openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "language": "TypeScript",
-      "stars": 397199,
-      "forks": 83346,
-      "pushedAt": "2026-12-31T18:51:03Z",
+      "stars": 397213,
+      "forks": 83349,
+      "pushedAt": "2027-01-01T00:46:46Z",
       "license": "MIT",
       "topics": [
         "ai",
@@ -185,8 +185,8 @@
       "url": "https://github.com/donnemartin/system-design-primer",
       "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
       "language": "Python",
-      "stars": 382423,
-      "forks": 59708,
+      "stars": 382437,
+      "forks": 59706,
       "pushedAt": "2026-09-15T01:10:09Z",
       "license": "NOASSERTION",
       "topics": [
@@ -213,8 +213,8 @@
       "url": "https://github.com/nilbuild/developer-roadmap",
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "language": "TypeScript",
-      "stars": 374866,
-      "forks": 45558,
+      "stars": 374867,
+      "forks": 45557,
       "pushedAt": "2026-12-28T15:37:26Z",
       "license": "NOASSERTION",
       "topics": [
@@ -246,8 +246,8 @@
       "url": "https://github.com/jwasham/coding-interview-university",
       "description": "A complete computer science study plan to become a software engineer.",
       "language": null,
-      "stars": 366374,
-      "forks": 85214,
+      "stars": 366382,
+      "forks": 85215,
       "pushedAt": "2026-11-07T16:03:02Z",
       "license": "CC-BY-SA-4.0",
       "topics": [
