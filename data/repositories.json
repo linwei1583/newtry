@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:39:31.551328+00:00",
+  "updatedAt": "2027-01-02T14:37:37.297367+00:00",
   "repositories": [
     {
       "rank": 1,
@@ -9,8 +9,8 @@
       "url": "https://github.com/codecrafters-io/build-your-own-x",
       "description": "Master programming by recreating your favorite technologies from scratch.",
       "language": "Markdown",
-      "stars": 572944,
-      "forks": 53370,
+      "stars": 573044,
+      "forks": 53376,
       "pushedAt": "2026-12-29T09:34:01Z",
       "license": "",
       "topics": [
@@ -30,8 +30,8 @@
       "url": "https://github.com/sindresorhus/awesome",
       "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
       "language": null,
-      "stars": 562786,
-      "forks": 39498,
+      "stars": 562975,
+      "forks": 39504,
       "pushedAt": "2026-09-02T02:10:47Z",
       "license": "CC0-1.0",
       "topics": [
@@ -50,8 +50,8 @@
       "url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "language": "TypeScript",
-      "stars": 519807,
-      "forks": 122592,
+      "stars": 520283,
+      "forks": 122643,
       "pushedAt": "2026-12-30T17:27:47Z",
       "license": "MIT",
       "topics": [
@@ -85,8 +85,8 @@
       "url": "https://github.com/public-apis/public-apis",
       "description": "A collective list of free APIs",
       "language": "Python",
-      "stars": 507874,
-      "forks": 58193,
+      "stars": 507970,
+      "forks": 58223,
       "pushedAt": "2027-01-01T19:20:01Z",
       "license": "MIT",
       "topics": [
@@ -113,8 +113,8 @@
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "language": "TypeScript",
-      "stars": 460813,
-      "forks": 46921,
+      "stars": 460840,
+      "forks": 46920,
       "pushedAt": "2026-12-30T19:15:03Z",
       "license": "BSD-3-Clause",
       "topics": [
@@ -143,8 +143,8 @@
       "url": "https://github.com/EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
       "language": "Python",
-      "stars": 404686,
-      "forks": 67481,
+      "stars": 404704,
+      "forks": 67484,
       "pushedAt": "2026-12-31T02:30:57Z",
       "license": "CC-BY-4.0",
       "topics": [
@@ -163,9 +163,9 @@
       "url": "https://github.com/openclaw/openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "language": "TypeScript",
-      "stars": 397279,
-      "forks": 83375,
-      "pushedAt": "2027-01-02T06:39:15Z",
+      "stars": 397304,
+      "forks": 83374,
+      "pushedAt": "2027-01-02T14:37:01Z",
       "license": "MIT",
       "topics": [
         "ai",
@@ -185,8 +185,8 @@
       "url": "https://github.com/donnemartin/system-design-primer",
       "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
       "language": "Python",
-      "stars": 382631,
-      "forks": 59728,
+      "stars": 382683,
+      "forks": 59737,
       "pushedAt": "2026-09-15T01:10:09Z",
       "license": "NOASSERTION",
       "topics": [
@@ -213,7 +213,7 @@
       "url": "https://github.com/nilbuild/developer-roadmap",
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "language": "TypeScript",
-      "stars": 374926,
+      "stars": 374947,
       "forks": 45563,
       "pushedAt": "2026-12-28T15:37:26Z",
       "license": "NOASSERTION",
@@ -247,7 +247,7 @@
       "description": "A complete computer science study plan to become a software engineer.",
       "language": null,
       "stars": 366439,
-      "forks": 85212,
+      "forks": 85209,
       "pushedAt": "2026-11-07T16:03:02Z",
       "license": "CC-BY-SA-4.0",
       "topics": [
